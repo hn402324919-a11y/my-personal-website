@@ -12,13 +12,13 @@ export async function generateMetadata(): Promise<Metadata> {
     description: "陈旖旎的个人设计作品集，涵盖产品体验、界面设计、品牌营销与 B 端网页。",
     icons: {
       icon: [
-        { url: "/favicon-32.png?v=cy1", type: "image/png", sizes: "32x32" },
-        { url: "/favicon.png?v=cy1", type: "image/png", sizes: "512x512" },
+        { url: "/favicon-32.png?v=cy2", type: "image/png", sizes: "32x32" },
+        { url: "/favicon.png?v=cy2", type: "image/png", sizes: "512x512" },
       ],
-      shortcut: "/favicon-32.png?v=cy1",
-      apple: { url: "/apple-touch-icon.png?v=cy1", sizes: "180x180", type: "image/png" },
+      shortcut: "/favicon-32.png?v=cy2",
+      apple: { url: "/apple-touch-icon.png?v=cy2", sizes: "180x180", type: "image/png" },
     },
-    manifest: "/site.webmanifest",
+    manifest: "/site.webmanifest?v=cy2",
     openGraph: {
       title: "CHENYNII — UI / BRAND DESIGNER",
       description: "Selected work in product experience, interface and brand design.",
