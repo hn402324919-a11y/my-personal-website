@@ -351,3 +351,33 @@
 - 线上浏览器验证：1440px 桌面、820px 平板、390px 手机；三类项目详情可打开和关闭，全部 11 个案例可切换；方向键切换及 Escape 关闭通过；更新后的文案、教育排版和 Heychic 图片已生效；未发现浏览器 console error。
 - 已发现且保留的布局问题：390px 手机首页 PROFILE / SELECTED WORK 章节标题区域右缘约 427px，存在约 37px 横向溢出；项目详情自身宽度为 390px。按本次保留现有设计的范围未额外修改此处，不能将手机首页声明为完全无问题。
 - 本次验证记录另作纯文档提交；网站代码、图片、域名、环境变量及部署配置不再变更。
+
+
+## 2026-10-13 工作经历日期修正上线
+
+- 用户授权部署上线；仅发布 PROFILE / EXPERIENCE 中杭州燧人科技的时间修正：`2022.06 — 2024.01` → `2022.06 — 2023.12`。
+- 发布提交：`1ea587c`，已推送 `origin/main`；原有本地 `app/globals.css` 手机标题调整未纳入此次提交。
+- `npm run build` 与 `npm run build:vercel` 通过；本次修改的 lint 为 0 错误、8 条既有图片警告，2 项测试通过。保留既有构建提示。
+- Vercel 两个关联项目均回传 success；正式站 chenynii-portfolio 部署：https://vercel.com/chen-y-ni-i/chenynii-portfolio/8SucDYNxWZmPVtj9JnrXxLhcep9p 。
+- https://www.chenynii.cn 正式页面已验证包含新日期且不包含旧日期；未更改部署配置。
+- 此发布记录保存在本地，未另行推送纯文档提交。
+
+
+## 2026-11-09 Heychic 最新案例图片上线
+
+- 用户授权上线，发布提交 `123f5ee` 已推送 `origin/main`。
+- 替换 Heychic 四张 WebP 分片并同步尺寸；完整图 2000 × 16764，质量 80，总计 1,065,238 字节，比上一版 2.79 MB 减少约 62%。保留既有比例、布局和懒加载。
+- 仅提交 `app/page.tsx` 和对应四张图片；既有本地手机标题 CSS 调整未纳入发布。
+- `npm run build`、`npm run build:vercel` 通过；2 项测试通过，lint 0 错误、8 条既有警告。
+- 正式项目 chenynii-portfolio 已返回部署 success：https://vercel.com/chen-y-ni-i/chenynii-portfolio/ASZHKhxTekfv83nF6n2Sqrkeb5nK 。
+- 正式站 https://www.chenynii.cn 的四张图片均成功获取，逐一验证内容与本地发布文件一致。线上浏览器交互验证遇到加载超时，不能声明线上全交互检查通过；本地三种尺寸验证通过。
+- 此发布记录保留在本地，未额外推送纯文档提交。
+
+
+## 2026-12-03 Cy 图标与职位名称更新
+
+- 发布范围：替换网站图标为确认的 Cy 连字版本，补齐 32/192/512px 图标、180px Apple Touch 图标及 Web Manifest。
+- PROFILE / EXPERIENCE：嗨希科技、杭州燧人科技、蘑菇街统一为 `UI / UX 设计师`；2017.01 — 2018.04 职位改为 `设计师`。
+- 本地 SSR 与浏览器预览已确认；标准构建及 2 项测试通过，lint 0 错误、8 条既有图片警告。
+- 原有未提交的手机标题 CSS 调整不纳入本次发布；保持既有 Vercel 自动部署配置。
+- 本记录随发布提交推送，线上结果待部署完成验证。
